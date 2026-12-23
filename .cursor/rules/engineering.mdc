@@ -1,0 +1,13 @@
+---
+description: How to write and change code in credentialing-service
+alwaysApply: true
+---
+
+# Engineering
+
+- Read callers and existing packages before editing.
+- Go: `internal/` for packages, `cmd/<binary>/` for entrypoints. One package per board adapter under `internal/board/`.
+- Small diffs. No refactors outside the task.
+- No secrets, real patient data, or full provider profiles in source, logs, tests, or committed screenshots.
+- After behavior changes, run `go test ./...`.
+- SQL migrations live in this repo when the database exists; apply via the project's migrate job on staging first.

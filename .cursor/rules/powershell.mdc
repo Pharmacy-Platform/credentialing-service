@@ -1,0 +1,11 @@
+---
+description: PowerShell and gcloud on Windows
+alwaysApply: true
+---
+
+# PowerShell
+
+- Quote gcloud args that contain commas: `"--update-env-vars=A=1,B=2"`. Use `--update-env-vars` to merge; `--set-env-vars` replaces the whole set.
+- Scratch tokens and curl jars go under `$env:TEMP`, never in the repo.
+- After Cloud Run env changes, read env back with `gcloud run services describe` before calling deploy done.
+- Stage git paths explicitly; no `git add -A` without review.

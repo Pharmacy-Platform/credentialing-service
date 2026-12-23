@@ -1,0 +1,12 @@
+---
+description: PHI, audit, and legal posture for credentialing
+alwaysApply: true
+---
+
+# Compliance
+
+- Built toward HIPAA-aligned handling; not described as certified.
+- No patient values in logs, traces, or error messages. Log check ids and NPI only when necessary.
+- Board automation requires legal review before production. Document terms URLs in each `FLOW.md`.
+- Staging uses synthetic providers. Do not copy production clinic provider rosters into this repo.
+- Evidence screenshots in production storage are access-controlled; git holds documentation and synthetic examples only.

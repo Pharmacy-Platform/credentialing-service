@@ -1,0 +1,12 @@
+---
+description: Tests for credentialing-service
+alwaysApply: true
+---
+
+# Tests
+
+- Add or update a test for every behavior you change.
+- Go: `go test ./...`. Python browser worker: pytest when that package exists.
+- Fix failures in code; do not skip or weaken assertions.
+- Prefer tests that hit handlers or adapters over mock-only checks.
+- Fixtures use synthetic NPIs and names only.

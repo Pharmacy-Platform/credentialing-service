@@ -1,0 +1,14 @@
+*.exe
+.env
+.env.*
+__pycache__/
+.venv/
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Local-only research artifacts (do not commit PHI or live provider screenshots)
+docs/site-research/**/screenshots/*.png
+docs/site-research/**/screenshots/*.pdf
+!docs/site-research/**/screenshots/.gitkeep

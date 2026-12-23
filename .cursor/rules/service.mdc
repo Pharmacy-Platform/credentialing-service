@@ -1,0 +1,12 @@
+---
+description: What credentialing-service is and how it fits the estate
+alwaysApply: true
+---
+
+# Credentialing service
+
+- Standalone Go service repository. Not part of EPCS, pharmacy, or fizy-meds backends.
+- Callers: clinic-app, Fizy Health, pharmacy-partners, EPCS evidence. The DEA RDA file is internal; never expose it in API responses or partner docs.
+- Estate map: Pharmacy-Platform/pharmacy-platform `docs/planning/APPLICATIONS.md`. Update that file when staging/prod projects exist.
+- Phase 0 is site inventory in `docs/site-research/`. Do not scrape production boards from Go until flows exist and counsel clears automated access.
+- Source fees target $0 (NPPES, LEIE, SAM, board sites, DEA file). No FSMB PDC or Baton dependencies.

@@ -1,0 +1,15 @@
+---
+description: Rules for board site research documentation
+alwaysApply: true
+---
+
+# Site research
+
+- Only official board, NCSBN, CMS, OIG, SAM, and DEA sources. No paid aggregators.
+- Use NPPES for disambiguation examples; prefer providers with uncommon names when demonstrating multi-match flows.
+- Every state folder gets `FLOW.md` and `FIELDS.md` from `docs/site-research/_templates/`.
+- Record captcha type and PyPasser module in `FLOW.md`; see `docs/planning/CAPTCHA_HANDLING.md`.
+- Document table results: which cell is clickable, pagination, and what happens when zero or many rows return.
+- Map license number, status, issue date, expiration date, and discipline fields explicitly in `FIELDS.md`.
+- Blockers go to `docs/site-research/ISSUES.md`; do not hide failures inside a state's flow doc only.
+- Default: screenshots under `screenshots/` are gitignored. Commit only redacted or clearly synthetic proof images when approved.
